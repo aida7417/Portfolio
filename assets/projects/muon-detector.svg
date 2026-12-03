@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#dfe8dc"/>
+  <path d="M0 430H960" stroke="#bccdbb" stroke-width="2"/>
+  <g fill="none" stroke="#315d49" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="330" y="100" width="300" height="92" rx="44"/>
+    <rect x="330" y="300" width="300" height="92" rx="44"/>
+    <path d="M480 192v108M385 146h190M385 346h190" stroke-width="6"/>
+    <path d="M480 36v38m-16-20 16-18 16 18M480 75v25" stroke-width="5"/>
+    <path d="M440 235h80M452 260h56" stroke-width="5" opacity=".65"/>
+  </g>
+  <g fill="#173f31" font-family="Arial,sans-serif" text-anchor="middle">
+    <text x="480" y="465" font-size="27" font-weight="700" letter-spacing="4">MUON DETECTION</text>
+    <text x="480" y="499" font-size="16" letter-spacing="2">PROJECT IMAGE PLACEHOLDER</text>
+  </g>
+</svg>

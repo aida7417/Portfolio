@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#e7e9d9"/>
+  <g transform="translate(180 95)">
+    <rect width="245" height="265" rx="12" fill="#f8f7ef" stroke="#7f9a7d" stroke-width="6"/>
+    <path d="M25 205l64-75 45 44 42-58 47 89H25z" fill="#9db69b"/>
+    <circle cx="174" cy="70" r="22" fill="#c4b988"/>
+    <g fill="#315d49" opacity=".35"><circle cx="48" cy="48" r="4"/><circle cx="90" cy="90" r="3"/><circle cx="207" cy="160" r="4"/><circle cx="135" cy="220" r="3"/></g>
+  </g>
+  <path d="M465 225h105m-20-20 20 20-20 20" fill="none" stroke="#315d49" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(615 95)">
+    <rect width="165" height="265" rx="12" fill="#f8f7ef" stroke="#7f9a7d" stroke-width="6"/>
+    <g fill="#315d49"><rect x="23" y="30" width="34" height="34" rx="4"/><rect x="66" y="30" width="34" height="34" rx="4" opacity=".7"/><rect x="109" y="30" width="34" height="34" rx="4" opacity=".35"/><rect x="23" y="73" width="34" height="34" rx="4" opacity=".5"/><rect x="66" y="73" width="34" height="34" rx="4"/><rect x="109" y="73" width="34" height="34" rx="4" opacity=".65"/><rect x="23" y="116" width="34" height="34" rx="4" opacity=".25"/><rect x="66" y="116" width="34" height="34" rx="4" opacity=".7"/><rect x="109" y="116" width="34" height="34" rx="4"/></g>
+    <path d="M35 190h95m-95 18h95m-95 18h66" stroke="#9db69b" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g fill="#173f31" font-family="Arial,sans-serif" text-anchor="middle">
+    <text x="480" y="435" font-size="27" font-weight="700" letter-spacing="4">IMAGE PROCESSING</text>
+    <text x="480" y="470" font-size="16" letter-spacing="2">PROJECT IMAGE PLACEHOLDER</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#dfe8dc"/>
+  <g transform="translate(260 65) rotate(-5 220 190)">
+    <rect x="0" y="0" width="440" height="360" rx="22" fill="#315d49" stroke="#173f31" stroke-width="12"/>
+    <g fill="none" stroke="#b9cba8" stroke-width="8" stroke-linecap="round">
+      <path d="M95 100h90v75h95v-70h75M95 100v150h90v-30h95v90h75"/>
+      <path d="M345 105v-40h50M345 285h55v-45M95 250H55v55"/>
+    </g>
+    <rect x="175" y="120" width="115" height="115" rx="9" fill="#e4e8d8" stroke="#173f31" stroke-width="9"/>
+    <rect x="202" y="147" width="61" height="61" rx="4" fill="#789477"/>
+    <g fill="#d8dfc9"><circle cx="95" cy="100" r="12"/><circle cx="280" cy="175" r="12"/><circle cx="345" cy="105" r="12"/><circle cx="345" cy="285" r="12"/><circle cx="95" cy="250" r="12"/></g>
+    <g stroke="#d8dfc9" stroke-width="7"><path d="M165 0v-34m30 34v-34m30 34v-34m30 34v-34m30 34v-34m30 34v-34"/><path d="M165 360v34m30-34v34m30-34v34m30-34v34m30-34v34m30-34v34"/></g>
+  </g>
+  <g fill="#173f31" font-family="Arial,sans-serif" text-anchor="middle">
+    <text x="480" y="472" font-size="27" font-weight="700" letter-spacing="4">EMBEDDED SYSTEMS</text>
+    <text x="480" y="506" font-size="16" letter-spacing="2">PROJECT IMAGE PLACEHOLDER</text>
+  </g>
+</svg>

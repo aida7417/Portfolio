@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait placeholder</title>
+  <desc id="desc">A cream and forest-green placeholder for a profile photograph.</desc>
+  <rect width="640" height="800" fill="#dfe7d9"/>
+  <circle cx="320" cy="285" r="112" fill="#a9baa5"/>
+  <path d="M112 760c18-154 96-242 208-242s190 88 208 242" fill="#a9baa5"/>
+  <path d="M0 0h640v800H0z" fill="none" stroke="#173f31" stroke-width="14" opacity=".16"/>
+  <text x="320" y="685" text-anchor="middle" fill="#173f31" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="3">YOUR PHOTO HERE</text>
+</svg>
