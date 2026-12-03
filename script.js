@@ -31,7 +31,7 @@ const projects = [
     "Hardware Testing"
   ],
   description: "Designed a custom Arduino-compatible development board focused on improving PCB layout, grounding, and power distribution to reduce electrical noise. Comparative testing against a commercial Arduino Uno demonstrated up to an 89% reduction in measured power-rail switching noise.",
-  report: "reports/Golden_Arduino_Report.pdf"
+  report: "reports/PCB_Board3_REPORT.pdf"
 },
 ];
 
