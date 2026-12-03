@@ -13,10 +13,10 @@ const projects = [
     report: ""
   },
   {
-    title: "Deep-Space Image Processing",
-    image: "assets/projects/image-processing.svg",
-    alt: "Illustration placeholder for an image-processing pipeline",
-    keywords: ["Python", "PyTorch", "CCD Noise", "Image Compression"],
+    title: "Optimizing Image Compression with CCD Applications",
+    image: "assets/projects/output_tiger",
+    alt: "Demonstration of CNN-7 Smoothing",
+    keywords: ["Python", "Deep Learning Image Restoration", "CCD Noise", "Image Compression"],
     description: "Built an image-processing pipeline to study how compression and simulated CCD noise affect image quality. The work included generating noisy and compressed image datasets, training neural-network models, and evaluating results with metrics including MAE, SSIM, and PSNR.",
     report: ""
   },
