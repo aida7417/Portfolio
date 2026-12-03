@@ -5,11 +5,11 @@
 */
 const projects = [
   {
-    title: "Muon Coincidence Telescope",
-    image: "assets/projects/muon-detector.svg",
-    alt: "Illustration placeholder for a two-tube Geiger muon detector",
-    keywords: ["Cosmic-Ray Detection", "Arduino", "Geiger Tubes", "Data Acquisition"],
-    description: "Developed an Arduino-based two-tube Geiger coincidence telescope to investigate cosmic-ray muons. The prototype uses interrupt-driven pulse timing to identify near-simultaneous detections in vertically separated sensors, with data logging and coincidence-rate analysis used to evaluate detector behavior.",
+    title: "Muon Detector for High Altitude Balloon Payload",
+    image: "assets/projects/MainPCB.png",
+    alt: "Main PCB for signal processing and logging.",
+    keywords: ["Cosmic-Ray Detection", "ESP32", "Photo Multiplier", "Data Acquisition"],
+    description: "Led a capstone team in developing a muon detector for a high-altitude balloon payload. The detector uses a scintillator and silicon photomultiplier to capture particle detections, with custom-designed circuit boards and an ESP32 to process signals and record coincident events. As project lead, I helped guide the design of a compact, lightweight, and reliable system that meets the strict size, weight, and power requirements for a high-altitude balloon flight.",
     report: ""
   },
   {
