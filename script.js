@@ -21,13 +21,18 @@ const projects = [
     report: ""
   },
   {
-    title: "Embedded Systems & PCB Design",
-    image: "assets/projects/embedded-pcb.svg",
-    alt: "Illustration placeholder for an embedded circuit board",
-    keywords: ["ESP32", "Arduino", "PCB Design", "Circuit Analysis"],
-    description: "Designed and built embedded electronics projects, including an ESP32-based Battleship game with two-player and AI modes. Also designed custom Arduino-related circuit boards, including a Thevenin-resistance measurement shield, as part of PCB design coursework.",
-    report: ""
-  }
+  title: "Golden Arduino",
+  image: "assets/projects/Screenshot 2026-11-09 215852.png",
+  alt: "Custom Arduino-compatible PCB",
+  keywords: [
+    "PCB Design",
+    "Altium Designer",
+    "Signal Integrity",
+    "Hardware Testing"
+  ],
+  description: "Designed a custom Arduino-compatible development board focused on improving PCB layout, grounding, and power distribution to reduce electrical noise. Comparative testing against a commercial Arduino Uno demonstrated up to an 89% reduction in measured power-rail switching noise.",
+  report: "reports/Golden_Arduino_Report.pdf"
+},
 ];
 
 const projectGrid = document.getElementById("project-grid");
