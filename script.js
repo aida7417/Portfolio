@@ -14,7 +14,7 @@ const projects = [
   },
   {
     title: "Optimizing Image Compression with CCD Applications",
-    image: "assets/projects/output_tiger",
+    image: "assets/projects/output_tiger.png",
     alt: "Demonstration of CNN-7 Smoothing",
     keywords: ["Python", "Deep Learning Image Restoration", "CCD Noise", "Image Compression"],
     description: "Built an image-processing pipeline to study how compression and simulated CCD noise affect image quality. The work included generating noisy and compressed image datasets, training neural-network models, and evaluating results with metrics including MAE, SSIM, and PSNR.",
